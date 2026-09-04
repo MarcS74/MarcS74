@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Marc Sustins professional portfolio">
+<title>Certifications | Marc Sustins</title>
+
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="assets/certifications-v7.css">
+
+<script defer src="assets/script.js"></script>
+</head>
+
+<body>
+
+<header class="site-header">
+<a class="brand" href="index.html">MS<span>.</span></a>
+
+<button class="menu"
+        aria-label="Open navigation"
+        aria-expanded="false">
+Menu
+</button>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="projects.html">Projects</a>
+<a href="certifications.html">Certifications</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<main>
+
+<section class="page-title">
+<p class="eyebrow">LEARNING</p>
+
+<h1>Certifications</h1>
+
+<p>
+Professional learning, verified credentials and continuing development.
+</p>
+</section>
+
+<section class="section">
+
+<div class="credentials-window" id="credentialsWindow">
+
+<div class="credentials">
+
+    <a href="https://learn.microsoft.com/api/credentials/share/en-us/MarcSustins-7028/D2D168B1EF6622DC?sharingId=5EF46AE0BA4C0DA9"
+       target="_blank"
+       rel="noopener">
+
+        <span>MICROSOFT</span>
+        <h2>AI Business Professional</h2>
+        <b>View public credential ↗</b>
+
+    </a>
+
+    <a href="https://coursera.org/share/8a3353bae4b0044c2bb09e9b5b882788"
+       target="_blank"
+       rel="noopener">
+
+        <span>COURSERA</span>
+        <h2>Microsoft 365 with Generative AI</h2>
+        <b>View public certificate ↗</b>
+
+    </a>
+
+        <a href="https://coursera.org/share/370012dd652ff7989ad928d5af6a8a03"
+       target="_blank"
+       rel="noopener">
+
+        <span>COURSERA</span>
+        <h2>Prompt Engineering for ChatGPT</h2>
+        <b>View public certificate ↗</b>
+
+    </a>
+
+    <a href="assets/certifications/Certificate_Level3_AI_Pioneer_Marc_Sustins.pdf"
+       target="_blank"
+       rel="noopener">
+
+        <span>ELIZA</span>
+        <h2>AI Pioneer Programme</h2>
+	<b>View public certificate ↗</b>
+	</a>
+
+ <a href="assets/certifications/Sec+.jpg"
+       target="_blank"
+       rel="noopener">
+
+        <span>CompTIA</span>
+        <h2>Security+</h2>
+	<b>View public certificate ↗</b>
+	</a>
+
+</div>
+</div>
+
+</section>
+
+</main>
+
+<footer>
+<div>
+<strong>Marc Sustins</strong>
+<span>Professional Portfolio</span>
+</div>
+
+<p>Desktop Support · Automation · Applied AI</p>
+</footer>
+
+<script>
+(() => {
+
+const w = document.getElementById('credentialsWindow');
+const g = w?.querySelector('.credentials');
+
+if (!w || !g) return;
+
+let paused = false;
+let last = 0;
+let resumeAt = 0;
+
+const shouldScroll = () =>
+g.children.length > 6 &&
+w.scrollWidth > w.clientWidth;
+
+w.addEventListener('mouseenter', () => {
+paused = true;
+});
+
+w.addEventListener('mouseleave', () => {
+paused = false;
+resumeAt = performance.now() + 2000;
+});
+
+w.addEventListener('scroll', () => {
+resumeAt = performance.now() + 2500;
+}, { passive: true });
+
+function tick(t) {
+
+if (
+shouldScroll() &&
+!paused &&
+t > resumeAt &&
+t - last > 35
+) {
+
+w.scrollLeft += 0.3;
+
+if (
+w.scrollLeft + w.clientWidth >=
+w.scrollWidth - 1
+) {
+w.scrollLeft = 0;
+}
+
+last = t;
+}
+
+requestAnimationFrame(tick);
+}
+
+requestAnimationFrame(tick);
+
+})();
+</script>
+
+</body>
+</html>

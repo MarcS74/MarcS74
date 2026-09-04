@@ -1,0 +1,112 @@
+/* =========================================
+   CERTIFICATIONS V7 OVERRIDE
+========================================= */
+
+.credentials-window {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 14px;
+    scrollbar-color: var(--sage) var(--mist);
+}
+
+.credentials-window a {
+    pointer-events: auto;
+}
+
+/* 3 certificates across */
+
+.credentials {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+/* card styling */
+
+.credentials > a,
+.credentials > div {
+
+    min-height: 220px !important;
+
+    padding: 30px !important;
+
+    border: 1px solid var(--line);
+
+    border-radius: 16px;
+
+    background: white;
+
+    text-decoration: none;
+
+    display: flex;
+    flex-direction: column;
+
+    box-shadow:
+        0 7px 25px rgba(27,59,54,.04);
+}
+
+/* small heading */
+
+.credentials span {
+    color: var(--sage);
+    font-size: .74rem;
+    font-weight: 900;
+    letter-spacing: .12em;
+}
+
+/* certificate title */
+
+.credentials h2 {
+    font-size: 1.4rem;
+    margin-top: 45px;
+    line-height: 1.25;
+}
+
+/* bottom link */
+
+.credentials b {
+    margin-top: auto;
+    color: var(--muted);
+    font-size: .78rem;
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+.credentials-window::-webkit-scrollbar {
+    height: 10px;
+}
+
+.credentials-window::-webkit-scrollbar-track {
+    background: var(--mist);
+    border-radius: 999px;
+}
+
+.credentials-window::-webkit-scrollbar-thumb {
+    background: var(--sage);
+    border: 2px solid var(--mist);
+    border-radius: 999px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width:900px) {
+
+    .credentials {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width:650px) {
+
+    .credentials {
+        grid-template-columns: 1fr;
+    }
+}
