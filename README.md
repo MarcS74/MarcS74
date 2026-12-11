@@ -1,6 +1,6 @@
 # Marc Sustins
 
-Senior Desktop Support (VP) with 20+ years in financial services and enterprise IT. I build PowerShell support tools, AI-assisted solutions and mobile apps.
+Senior Desktop Support (VP) with 25+ years in financial services and enterprise IT. I build PowerShell support tools, AI-assisted solutions and mobile apps.
 
 **Portfolio:** https://marcs74.github.io/MarcS74/
 **LinkedIn:** https://www.linkedin.com/in/marc-sustins-66612984/
