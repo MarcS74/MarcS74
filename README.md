@@ -17,4 +17,4 @@ PowerShell · Windows 11 · Microsoft 365 · App-V · VDI · SCCM/MECM · Servic
 
 ## Learning
 
-Azure Administrator (AZ-104) · Azure AI · cybersecurity
+Applied AI · Azure AI · cybersecurity
